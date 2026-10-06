@@ -1,27 +1,20 @@
 {
-    "generated":  "2026-09-27T07:37:57.8519489Z",
-    "sections":  [
-                     {
-                         "groups":  [
-                                        {
-                                            "slug":  "mappa-portfolio",
-                                            "files":  [
-                                                          {
-                                                              "label":  "MAPPA Portfolio",
-                                                              "path":  "mockups/mappa-portfolio/index.html"
-                                                          }
-                                                      ]
-                                        }
-                                    ],
-                         "id":  "mockups",
-                         "label":  "Mockups"
-                     },
-                     {
-                         "groups":  [
-
-                                    ],
-                         "id":  "design-systems",
-                         "label":  "Design Systems"
-                     }
-                 ]
+  "generated": "2026-10-06T15:13:18.6417532Z",
+  "sections": [
+    {
+      "id": "mockups",
+      "label": "Mockups",
+      "groups": [
+        {
+          "slug": "mappa-portfolio",
+          "files": [
+            {
+              "label": "MAPPA Portfolio",
+              "path": "mockups/mappa-portfolio/index.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

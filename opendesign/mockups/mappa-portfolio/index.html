@@ -251,7 +251,75 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="10" aria-label="10 Demo">
+    <section class="slide" data-slide="10" aria-label="10 核心流程測試與問題追蹤">
+      <div class="canvas">
+        <header class="slide-header"><span>MAPPA</span><span>05 / TESTING THE DEMO</span></header>
+        <div class="testing-intro reveal-group">
+          <div>
+            <p class="eyebrow">CORE FLOW TEST / 第一輪實機測試</p>
+            <h2>核心流程測試與問題追蹤</h2>
+            <p>完成 Web Demo 後，以 iPhone 實際走過發布、回看、取消與種樹流程；將異常整理成可重現步驟，再交由 AI 協助排查與修改。</p>
+          </div>
+          <dl class="testing-meta">
+            <div><dt>測試環境</dt><dd>iPhone 17・Safari 加入主畫面</dd></div>
+            <div><dt>補充對照</dt><dd>Safari 分頁・電腦端</dd></div>
+            <div><dt>目前進度</dt><dd>第一輪完成・部分項目待實機複測</dd></div>
+          </dl>
+        </div>
+
+        <div class="testing-grid">
+          <section class="testing-section reveal-media" aria-label="核心流程檢查">
+            <div class="testing-section-head">
+              <p>01 / 核心流程檢查</p>
+              <span><strong>9 項</strong>已測流程皆可完成</span>
+            </div>
+            <div class="testing-table-wrap">
+              <table class="testing-table testing-flow-table">
+                <colgroup><col /><col /><col /><col /></colgroup>
+                <thead><tr><th>編號</th><th>測試項目</th><th>第一輪操作結果</th><th>狀態</th></tr></thead>
+                <tbody>
+                  <tr><td>01</td><td>照片搭配文字發布</td><td>成功送出，跳轉至指定地點列表</td><td>通過</td></tr>
+                  <tr><td>02</td><td>回憶查看與返回</td><td>內容正常，返回後仍能找到紀錄</td><td>通過</td></tr>
+                  <tr><td>03</td><td>全空白內容送出</td><td>送出按鈕保持不可操作</td><td>通過</td></tr>
+                  <tr><td>04</td><td>僅照片發布</td><td>可發布，列表顯示預設提示文字</td><td>通過</td></tr>
+                  <tr><td>05</td><td>取消新增</td><td>顯示捨棄確認，離開後未新增紀錄</td><td>通過</td></tr>
+                  <tr><td>06</td><td>繼續編輯</td><td>照片與文字保留，可繼續修改</td><td>通過</td></tr>
+                  <tr><td>07</td><td>地圖回看</td><td>指定地點正常顯示測試貼文</td><td>通過</td></tr>
+                  <tr><td>08</td><td>新增地點／種樹</td><td>流程可完成，新地點可正常開啟</td><td>通過</td></tr>
+                  <tr><td>09</td><td>地圖定位</td><td>定位可用，載入速度另列觀察</td><td>通過</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="testing-section testing-issues stagger" aria-label="發現問題與修正追蹤">
+            <div class="testing-section-head">
+              <p>02 / 發現問題與修正追蹤</p>
+              <span>功能結果與顯示問題分開記錄</span>
+            </div>
+            <div class="testing-table-wrap">
+              <table class="testing-table testing-issue-table">
+                <colgroup><col /><col /><col /></colgroup>
+                <thead><tr><th>編號</th><th>問題與排查結果</th><th>目前狀態</th></tr></thead>
+                <tbody>
+                  <tr><td>01</td><td><strong>輸入地點名稱後，畫面比例沒有恢復</strong><span>已縮小到「輸入名稱 → 收起鍵盤 → 進入發布頁」的重現路徑；本次修正尚未明確涵蓋。</span></td><td><i class="is-pending">待釐清／待修正</i></td></tr>
+                  <tr><td>02</td><td><strong>主畫面模式出現底部留白與位置偏移</strong><span>已調整 iOS 狀態列模式並完成部署；需重新建立捷徑後，以 iPhone 實機複測。</span></td><td><i class="is-adjusted">已部署・待複測</i></td></tr>
+                  <tr><td>03</td><td><strong>地圖載入感覺較慢</strong><span>目前僅為操作感受，尚未量測耗時，也未確認為效能缺陷。</span></td><td><i class="is-observing">持續觀察</i></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="testing-method">
+              <small>AI COLLABORATION / 協作方式</small>
+              <p>實機操作 <b>→</b> 整理重現步驟 <b>→</b> 程式排查與修改 <b>→</b> 部署 <b>→</b> 實機複測</p>
+            </div>
+            <p class="testing-limit"><strong>驗證限制｜</strong>型別檢查、正式建置、208 項自動化測試與部署檢查皆通過；以上仍不能取代 iPhone 實機驗證。</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="11" aria-label="11 Demo">
       <div class="canvas">
         <header class="slide-header"><span>MAPPA</span><span>05 / GROWING MAPPA INTO A DEMO</span></header>
         <div class="demo-copy reveal-group">
@@ -271,7 +339,7 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="11" aria-label="11 下一步驗證">
+    <section class="slide" data-slide="12" aria-label="12 下一步驗證">
       <div class="canvas">
         <header class="slide-header"><span>MAPPA</span><span>05 / GROWING MAPPA INTO A DEMO</span></header>
         <div class="hero-copy final-hero reveal-group">
@@ -289,7 +357,7 @@
 
   <nav class="deck-nav" aria-label="簡報導覽">
     <button class="nav-arrow" data-dir="prev" aria-label="上一頁">←</button>
-    <button class="page-indicator" aria-label="開啟頁面選單"><span id="page-current">01</span><i></i><span>11</span></button>
+    <button class="page-indicator" aria-label="開啟頁面選單"><span id="page-current">01</span><i></i><span>12</span></button>
     <button class="nav-arrow" data-dir="next" aria-label="下一頁">→</button>
   </nav>
   <div class="progress" aria-hidden="true"><i></i></div>
@@ -300,7 +368,7 @@
     <button data-go="1">01&nbsp; MAPPA</button><button data-go="2">02&nbsp; 創作起點</button><button data-go="3">03&nbsp; 問題背景</button>
     <button data-go="4">04&nbsp; 設計原則</button><button data-go="5">05&nbsp; 視覺調性</button><button data-go="6">06&nbsp; 資訊架構</button>
     <button data-go="7">07&nbsp; 體驗迭代</button><button data-go="8">08&nbsp; 視覺系統</button><button data-go="9">09&nbsp; 互動機制</button>
-    <button data-go="10">10&nbsp; Demo</button><button data-go="11">11&nbsp; 下一步</button>
+    <button data-go="10">10&nbsp; 核心流程測試</button><button data-go="11">11&nbsp; Demo</button><button data-go="12">12&nbsp; 下一步</button>
   </div>
 
   <dialog id="sitemap-dialog" class="annex-dialog sitemap-dialog">
