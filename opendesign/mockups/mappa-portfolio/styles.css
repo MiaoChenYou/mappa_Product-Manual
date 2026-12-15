@@ -112,6 +112,27 @@ img { display: block; max-width: 100%; }
   font-size: 29px;
   line-height: 1.7;
 }
+.cover-cta {
+  display: inline-flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  margin-top: 26px;
+  padding: 0 30px;
+  color: var(--surface);
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--forest);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-decoration: none;
+  transition: color 220ms var(--ease), background 220ms var(--ease), transform 220ms var(--ease);
+}
+.cover-cta:hover { color: var(--forest); background: transparent; transform: translateY(-2px); }
+.cover-cta:focus-visible { outline: 3px solid rgba(232, 117, 67, .48); outline-offset: 4px; }
+.cover-cta span { font-size: 24px; line-height: 1; }
 .cover-overview {
   width: 100%;
   margin: 44px 0 0;
@@ -1080,6 +1101,8 @@ img { display: block; max-width: 100%; }
   .cover-copy .eyebrow { margin-bottom: 12px; }
   .cover h1 { font-size: 64px; line-height: 1; letter-spacing: .04em; }
   .cover-summary { margin-top: 18px; font-size: 18px; line-height: 1.65; }
+  .cover-cta { min-height: 50px; margin-top: 22px; padding: 0 22px; font-size: 15px; }
+  .cover-cta span { font-size: 19px; }
   .cover-overview { margin-top: 28px; }
   .cover-overview > div { display: block; padding: 14px 0; }
   .cover-overview dt { font-size: 11px; }
